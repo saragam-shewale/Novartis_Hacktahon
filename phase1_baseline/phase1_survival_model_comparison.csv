@@ -1,0 +1,16 @@
+model,feature_set,studytype2_mean_fold_c_index,fold_sd,mean_official_domain_c_index,status,runtime_seconds
+CoxPH,baseline_demographic_disease,0.6139429206012552,0.022549984445846487,,completed,0.9389329000005091
+CoxPH,baseline_plus_longitudinal,0.5865844463966636,0.036083172737159365,,completed,8.83862229999977
+CoxPH,baseline_plus_prior_history,0.6197119979913608,0.02129269721491507,,completed,3.483580099999017
+CoxPH,full_engineered,0.5882849838898372,0.024673991507720573,,completed,11.743048099999214
+CoxPH,clinically_selected,0.6173142465437887,0.022451032255136498,,completed,1.7893853000005038
+"ElasticNetCox(alpha=5.0,l1=0.25)",full_engineered,0.595816260230422,0.025877201371652517,,completed,16.129491000001508
+"ElasticNetCox(alpha=10.0,l1=0.5)",full_engineered,0.6170310563530714,0.02833316236165613,,completed,17.28721730000143
+"ElasticNetCox(alpha=20.0,l1=0.8)",full_engineered,0.6270289172453932,0.023987464451969597,,completed,17.971161999999822
+"ElasticNetCox(alpha=5.0,l1=0.25)",clinically_selected,0.6182378608583126,0.023689931582333623,,completed,3.6551220000001194
+"ElasticNetCox(alpha=10.0,l1=0.5)",clinically_selected,0.6210503304442315,0.01592020194378279,,completed,4.791624599998613
+"ElasticNetCox(alpha=20.0,l1=0.8)",clinically_selected,0.6275455639179927,0.013657638620258667,,completed,4.093631499999901
+CoxPH_unpenalized,baseline_plus_longitudinal,,,,failed_convergence,
+RandomSurvivalForest,full_engineered,,,,blocked_dependency_missing,0.0
+XGBoostAFT,full_engineered,,,,blocked_dependency_missing,0.0
+CatBoostSurvivalAft,full_engineered,,,,blocked_dependency_missing,0.0

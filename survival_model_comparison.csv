@@ -1,0 +1,40 @@
+model,feature_set,studytype2_mean_fold_c_index,fold_sd,mean_official_domain_c_index,status,runtime_seconds,delta_vs_baseline
+CoxPH,baseline_demographic_disease,0.6139429206012552,0.022549984445846487,,completed,0.9170607999985805,0.0
+CoxPH,baseline_plus_longitudinal,0.5866079620416134,0.03617307617614657,,completed,9.163115499999549,
+CoxPH,baseline_plus_prior_history,0.6197119979913608,0.02129269721491507,,completed,3.591492000001381,
+CoxPH,full_engineered,0.5882943606322008,0.024647143275525522,,completed,11.955486400000154,
+CoxPH,clinically_selected,0.6173142465437887,0.022451032255136498,,completed,1.8092121000008774,
+"ElasticNetCox(alpha=5.0,l1=0.25)",full_engineered,0.5958521316909492,0.02587290265743965,,completed,16.83312389999992,
+"ElasticNetCox(alpha=10.0,l1=0.5)",full_engineered,0.6170662553440884,0.028238563556463803,,completed,18.07314459999907,
+"ElasticNetCox(alpha=20.0,l1=0.8)",full_engineered,0.6270627270362228,0.023896050737947733,,completed,18.829145000001517,
+"ElasticNetCox(alpha=5.0,l1=0.25)",clinically_selected,0.6182378608583126,0.023689931582333623,,completed,3.8845423000002484,
+"ElasticNetCox(alpha=10.0,l1=0.5)",clinically_selected,0.6210503304442315,0.01592020194378279,,completed,5.26883160000034,
+"ElasticNetCox(alpha=20.0,l1=0.8)",clinically_selected,0.6275455639179927,0.013657638620258667,,completed,4.4876361000006,
+CoxPH_unpenalized,baseline_plus_longitudinal,,,,failed_convergence,,
+RandomSurvivalForest,full_engineered,,,,blocked_dependency_missing,0.0,
+XGBoostAFT,full_engineered,,,,blocked_dependency_missing,0.0,
+CatBoostSurvivalAft,full_engineered,,,,blocked_dependency_missing,0.0,
+"ElasticNetCox(alpha=20,l1_ratio=0.8)",demographic_only,0.550181978203291,0.030497110131759864,,completed,,-0.06102827536538693
+"ElasticNetCox(alpha=20,l1_ratio=0.8)",disease_characteristics_only,0.6094142674196886,0.01752589055426431,,completed,,-0.001795986148989215
+"ElasticNetCox(alpha=20,l1_ratio=0.8)",baseline_demographic_disease,0.6112102535686779,0.016638857447203306,,completed,,0.0
+"ElasticNetCox(alpha=20,l1_ratio=0.8)",baseline_plus_prior_medications,0.6215505415706878,0.013396716580501558,,completed,,0.010340288002009878
+"ElasticNetCox(alpha=20,l1_ratio=0.8)",baseline_plus_prior_radiation_and_surgery,0.6127131124322733,0.024576190229683652,,completed,,0.0015028588635954908
+"ElasticNetCox(alpha=20,l1_ratio=0.8)",baseline_plus_vital_signs,0.6034458781397106,0.01636045016501716,,completed,,-0.007764375428967241
+"ElasticNetCox(alpha=20,l1_ratio=0.8)",baseline_plus_ECOG,0.617339770677364,0.022400040728546424,,completed,,0.006129517108686189
+"ElasticNetCox(alpha=20,l1_ratio=0.8)",baseline_plus_ECG,0.6122548761408473,0.03323363411642373,,completed,,0.0010446225721693736
+"ElasticNetCox(alpha=20,l1_ratio=0.8)",baseline_plus_quality_of_life,0.609883908467834,0.023079047093792063,,completed,,-0.0013263451008437954
+"ElasticNetCox(alpha=20,l1_ratio=0.8)",combined_baseline_plus_longitudinal,0.6116809838263941,0.028863810142239318,,completed,,0.0004707302577161565
+"ElasticNetCox(alpha=20,l1_ratio=0.8)",combined_baseline_plus_prior_treatments,0.6283736604905579,0.024817086338338658,,completed,,0.01716340692187992
+"ElasticNetCox(alpha=20,l1_ratio=0.8)",combined_full_engineered,0.6270627270362228,0.023896050737947733,,completed,,0.01585247346754488
+"ElasticNetCox(alpha=20,l1_ratio=0.8)",adverse_events_and_medical_history,,,,blocked_temporal_availability_unverified,,
+NestedElasticNetCox,full_engineered_plus_ECOG_ge2,0.6260170682287829,0.02611936131196131,,completed,472.4292499000003,
+OOF rank ensemble: elasticnet_rank_only,full_engineered,0.6270289172453932,0.023987464451969597,,completed,,
+OOF rank ensemble: cox_elasticnet_rank_25_75,full_engineered,0.6219858731386834,0.024884092323212658,,completed,,
+OOF rank ensemble: cox_elasticnet_rank_50_50,full_engineered,0.6127093650928749,0.024287900368603472,,completed,,
+OOF rank ensemble: cox_elasticnet_rank_75_25,full_engineered,0.6009514906244166,0.02416423217988773,,completed,,
+OOF rank ensemble: Cox_plus_RandomSurvivalForest,full_engineered,,,,blocked_local_dependency_missing_target_environment_unverified,,
+OOF rank ensemble: Cox_plus_XGBoost_AFT,full_engineered,,,,blocked_local_dependency_missing_target_environment_unverified,,
+OOF rank ensemble: Cox_plus_CatBoost_SurvivalAft,full_engineered,,,,blocked_local_dependency_missing_target_environment_unverified,,
+RandomSurvivalForest,full_engineered,,,,blocked_local_dependency_missing_target_environment_unverified,0.0,
+XGBoostAFT,full_engineered,,,,blocked_local_dependency_missing_target_environment_unverified,0.0,
+CatBoostSurvivalAft,full_engineered,,,,blocked_local_dependency_missing_target_environment_unverified,0.0,
